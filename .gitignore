@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+artifacts/models/
+artifacts/tmp_upload/
+data/processed/
